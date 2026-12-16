@@ -24,104 +24,158 @@
     <meta name="twitter:description" content="Boost your online presence with expert SEO, Meta Ads, and digital marketing services. Rank higher on Google and grow your business with Rank With Rupali.">
     <meta name="twitter:image" content="https://rankwithrupali.in/preview.jpg">
 
+    <!-- 1. Brand, Person & Services Schema -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
-
-        {
-          "@type": "ProfessionalService",
-          "name": "Rank With Rupali",
-          "url": "https://rankwithrupali.in/",
-          "description": "Boost your online presence with expert SEO, Meta Ads, and digital marketing services. Rank higher on Google and grow your business with Rank With Rupali.",
-          "serviceType": [
-            "SEO Services",
-            "Meta Ads",
-            "Google Ads",
-            "Digital Marketing"
-          ],
-          "areaServed": "India",
-          "image": "https://rankwithrupali.in/preview.jpg"
-        },
-
-        {
-          "@type": "Person",
-          "name": "Rupali",
-          "url": "https://rankwithrupali.in/",
-          "jobTitle": "SEO Freelancer",
-          "worksFor": {
-            "@type": "ProfessionalService",
-            "name": "Rank With Rupali"
-          },
-          "knowsAbout": [
-            "Technical SEO",
-            "On-Page SEO",
-            "Meta Ads",
-            "Google Ads",
-            "Content Optimization",
-            "Digital Marketing"
-          ]
-        },
-
         {
           "@type": "WebSite",
+          "@id": "https://rankwithrupali.in/#website",
+          "url": "https://rankwithrupali.in/",
           "name": "Rank With Rupali",
-          "url": "https://rankwithrupali.in/"
+          "description": "Freelance Digital Marketer, SEO Expert, Meta Ads & Google Ads Consultant in India.",
+          "inLanguage": "en-IN",
+          "publisher": {
+            "@id": "https://rankwithrupali.in/#organization"
+          }
         },
-
         {
-          "@type": "FAQPage",
-          "mainEntity": [
+          "@type": "Person",
+          "@id": "https://rankwithrupali.in/#person",
+          "name": "Rupali",
+          "url": "https://rankwithrupali.in/",
+          "image": "https://rankwithrupali.in/assets/img/logo.svg",
+          "jobTitle": "Freelance Digital Marketer & Performance Marketing Consultant",
+          "worksFor": {
+            "@id": "https://rankwithrupali.in/#organization"
+          },
+          "knowsAbout": [
+            "Search Engine Optimization (SEO)",
+            "Meta Ads (Facebook & Instagram Advertising)",
+            "Google Ads (PPC)",
+            "Social Media Marketing",
+            "Performance Marketing",
+            "Lead Generation",
+            "D2C Brand Growth"
+          ]
+        },
+        {
+          "@type": "OnlineBusiness",
+          "@id": "https://rankwithrupali.in/#organization",
+          "name": "Rank With Rupali",
+          "url": "https://rankwithrupali.in/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://rankwithrupali.in/assets/img/logo.svg"
+          },
+          "founder": {
+            "@id": "https://rankwithrupali.in/#person"
+          },
+          "description": "Remote digital marketing consultancy in India providing SEO, Meta Ads, Google Ads, and Social Media Handling for small businesses, startups, Indian D2C brands, and international clients.",
+          "areaServed": [
+            { "@type": "Country", "name": "India" },
+            { "@type": "City", "name": "Dubai" },
+            { "@type": "Country", "name": "Canada" }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Digital Marketing Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Search Engine Optimization (SEO)",
+                  "serviceType": "SEO Consulting",
+                  "provider": { "@id": "https://rankwithrupali.in/#person" },
+                  "description": "On-page, off-page, and technical SEO strategies to improve search rankings and organic traffic."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Meta Ads Management (Facebook & Instagram)",
+                  "serviceType": "Paid Social Advertising",
+                  "provider": { "@id": "https://rankwithrupali.in/#person" },
+                  "description": "Full-funnel Meta ad campaign planning, audience targeting, ad copy, testing, and conversion optimization."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Google Ads Management (PPC)",
+                  "serviceType": "Search Engine Marketing",
+                  "provider": { "@id": "https://rankwithrupali.in/#person" },
+                  "description": "High-intent Google Search and PPC campaign setup, keyword targeting, bid management, and ROI optimization."
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Social Media Handling",
+                  "serviceType": "Social Media Management",
+                  "provider": { "@id": "https://rankwithrupali.in/#person" },
+                  "description": "Content planning, caption writing, creative direction, posting, and audience engagement."
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+    </script>
 
+    <!-- 2. Dedicated FAQPage Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
             {
               "@type": "Question",
               "name": "Do you work with small businesses?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, I work with startups, local businesses, and growing brands to improve online visibility through SEO, Meta Ads, and digital marketing strategies."
+                "text": "Yes. I work with small businesses, startups, growing Indian brands, and international clients. My digital marketing approach is tailored to your business size, goals, target audience, and budget."
               }
             },
-
             {
               "@type": "Question",
               "name": "How long does SEO take to show results?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "SEO typically takes 3 to 6 months to show noticeable improvements depending on competition, website condition, and strategy implementation."
+                "text": "SEO is a long-term process. Initial improvements may appear within a few months, but timelines depend on your website's current condition, competition, industry, and SEO strategy. Consistent optimization is important for sustainable results."
               }
             },
-
             {
               "@type": "Question",
               "name": "Do you manage ad campaigns fully?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, I handle complete Meta Ads and Google Ads campaign management including strategy, targeting, optimization, and performance tracking."
+                "text": "Yes. I can manage Meta Ads and Google Ads, including campaign planning, audience and keyword targeting, ad copy, campaign setup, monitoring, testing, and optimization."
               }
             },
-
             {
               "@type": "Question",
               "name": "Can you handle social media completely?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, I provide social media management services including content planning, posting, engagement, and performance optimization."
+                "text": "I provide social media marketing and handling support, including content planning, captions, creative direction, posting, and engagement activities based on the agreed scope."
               }
             },
-
             {
               "@type": "Question",
               "name": "Do you work with international clients?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, I work with clients globally and provide digital marketing services remotely for businesses across different industries."
+                "text": "Yes. I work remotely with businesses in India and international markets, including Dubai, Canada, and other locations."
               }
             }
-
           ]
-        }
-
-      ]
     }
     </script>
 
