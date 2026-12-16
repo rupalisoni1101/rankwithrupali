@@ -33,9 +33,8 @@ nav {
 nav.scrolled { background: rgba(255,252,250,0.95); box-shadow: 0 2px 28px rgba(15,118,110,0.09); }  
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }  
 .logo-mark {  
-  width: 38px; height: 38px; border-radius: 12px;  
-  background: var(--teal); display: flex; align-items: center; justify-content: center;  
-  font-family: var(--serif); color: white; font-size: 15px; font-weight: 900;  
+  width: 38px; height: 38px; border-radius: 12px;
+  display: block; object-fit: contain;
   animation: logoPulse 4s infinite;
 }
 @keyframes logoPulse {
