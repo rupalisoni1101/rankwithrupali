@@ -367,7 +367,7 @@ footer { background: var(--charcoal); padding: 2rem 5vw; display: flex; flex-dir
 
 @media (max-width: 760px) {
   section { padding: 4rem 4vw; }
-  .process-workflow-frame { height: 1250px; }
+  .process-workflow-frame { height: 1500px; }
   .hero-btns { flex-direction: column; align-items: center; }
   .hero-btns a { width: 100%; max-width: 420px; }
   .btn-coral, .btn-outline, .btn-white { justify-content: center; }

@@ -68,6 +68,20 @@ document.addEventListener('DOMContentLoaded', () => {
         revealObserver.observe(el);
     });
 
+    const processFrame = document.querySelector('.process-workflow-frame');
+    if (processFrame) {
+        const resizeProcessFrame = () => {
+            const frameDocument = processFrame.contentDocument;
+            if (frameDocument && frameDocument.readyState === 'complete') {
+                processFrame.style.height = `${frameDocument.documentElement.scrollHeight}px`;
+            }
+        };
+
+        processFrame.addEventListener('load', resizeProcessFrame);
+        window.addEventListener('resize', resizeProcessFrame);
+        resizeProcessFrame();
+    }
+
     // Keep content visible if a section is missed by IntersectionObserver.
     window.setTimeout(() => {
         document.querySelectorAll('.reveal').forEach(el => el.classList.add('v'));
