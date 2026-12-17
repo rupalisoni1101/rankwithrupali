@@ -259,6 +259,14 @@ h2 em { font-style: italic; color: var(--teal); }
 #process { background: var(--beige); position: relative; }  
 .process-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; max-width: 1200px; margin: 0 auto; }  
 .process-list { display: flex; flex-direction: column; gap: 2rem; margin-top: 3rem; }  
+.process-workflow-frame {
+  width: 100%;
+  height: 820px;
+  border: 0;
+  border-radius: 40px;
+  overflow: hidden;
+  scrollbar-width: none;
+}
 .p-step {  
   display: flex; gap: 1.5rem; align-items: flex-start;  
   background: white; border-radius: 28px; padding: 2rem;  
@@ -320,12 +328,14 @@ h2 em { font-style: italic; color: var(--teal); }
 .faq-item.open .faq-a { max-height: 200px; padding-bottom: 2rem; }
 
 /* BOOK */  
-#book { background: var(--teal); padding: 10rem 5vw; color: white; position: relative; overflow: hidden; }  
+#book { background: var(--teal-pale); padding: 10rem 5vw; color: var(--text); position: relative; overflow: hidden; }
 .book-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; max-width: 1200px; margin: 0 auto; }  
 .book-copy { max-width: 620px; }  
-.book-copy h2 { color: white; font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: 1.5rem; }  
-.book-copy p { font-size: 1.2rem; color: rgba(255,255,255,0.9); line-height: 1.8; margin-bottom: 2.5rem; font-weight: 500; }  
+.book-copy h2 { color: var(--charcoal); font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: 1.5rem; }
+.book-copy p { font-size: 1.2rem; color: var(--muted); line-height: 1.8; margin-bottom: 2.5rem; font-weight: 500; }
 .book-art img { width: 100%; height: auto; border-radius: 32px; box-shadow: 0 30px 60px rgba(0,0,0,0.18); }  
+#book .btn-white { background: var(--teal); color: white; }
+#book .btn-white:hover { background: var(--teal-dark); }
 .btn-white { display: inline-flex; align-items: center; gap: 12px; background: white; color: var(--teal); font-family: var(--sans); font-weight: 800; font-size: 1.1rem; padding: 1.2rem 3rem; border-radius: 100px; text-decoration: none; box-shadow: 0 15px 45px rgba(0,0,0,0.2); transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }  
 .btn-white:hover { transform: translateY(-5px) scale(1.05); box-shadow: 0 20px 60px rgba(0,0,0,0.3); }  
 
@@ -357,6 +367,7 @@ footer { background: var(--charcoal); padding: 2rem 5vw; display: flex; flex-dir
 
 @media (max-width: 760px) {
   section { padding: 4rem 4vw; }
+  .process-workflow-frame { height: 1250px; }
   .hero-btns { flex-direction: column; align-items: center; }
   .hero-btns a { width: 100%; max-width: 420px; }
   .btn-coral, .btn-outline, .btn-white { justify-content: center; }

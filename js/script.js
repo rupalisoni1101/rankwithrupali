@@ -68,6 +68,11 @@ document.addEventListener('DOMContentLoaded', () => {
         revealObserver.observe(el);
     });
 
+    // Keep content visible if a section is missed by IntersectionObserver.
+    window.setTimeout(() => {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('v'));
+    }, 2500);
+
     // FAQ Toggle
     window.toggleFaq = (el) => {
         const isOpen = el.classList.contains('open');

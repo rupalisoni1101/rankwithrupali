@@ -1,0 +1,280 @@
+<svg viewBox="0 0 700 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style><![CDATA[.rwr-magnet-stage {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .rwr-magnet-stage svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  /* Subtle Breathing for the Woman & Magnet */
+  .woman-breathe {
+    animation: breathe 4s ease-in-out infinite;
+  }
+  @keyframes breathe {
+    0%, 100% { transform: translateY(0px); }
+    50%      { transform: translateY(-4px); }
+  }
+
+  /* Eye Blink */
+  .blink {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: blinkEye 4.6s infinite;
+  }
+  @keyframes blinkEye {
+    0%, 92%, 100% { transform: scaleY(1); }
+    95%           { transform: scaleY(0.1); }
+  }
+
+  /* Magnetic Pull Animation (icons glide toward the magnet) */
+  .pull-1 { animation: pullInA 3.2s ease-in-out infinite; }
+  .pull-2 { animation: pullInB 3.6s ease-in-out infinite 0.5s; }
+  .pull-3 { animation: pullInC 3s ease-in-out infinite 0.9s; }
+
+  @keyframes pullInA {
+    0%, 100% { transform: translate(0, 0); }
+    50%      { transform: translate(-18px, 6px) scale(1.04); }
+  }
+  @keyframes pullInB {
+    0%, 100% { transform: translate(0, 0); }
+    50%      { transform: translate(-14px, -4px) scale(1.03); }
+  }
+  @keyframes pullInC {
+    0%, 100% { transform: translate(0, 0); }
+    50%      { transform: translate(-16px, -8px) scale(1.05); }
+  }
+
+  /* Floating Digital Marketing Badges on the Left */
+  .float-a { animation: floatY 3.8s ease-in-out infinite; }
+  .float-b { animation: floatY 4.4s ease-in-out infinite 0.6s; }
+  .float-c { animation: floatY 3.5s ease-in-out infinite 1s; }
+  @keyframes floatY {
+    0%, 100% { transform: translateY(0px); }
+    50%      { transform: translateY(-9px); }
+  }
+
+  /* Smooth Gear Rotation */
+  .spin-gear {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: spin 9s linear infinite;
+  }
+  @keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+  }
+
+  /* Magnetic Field Pulse Lines */
+  .mag-wave {
+    animation: wavePulse 1.8s ease-out infinite;
+  }
+  .mag-wave-2 {
+    animation: wavePulse 1.8s ease-out infinite 0.6s;
+  }
+  @keyframes wavePulse {
+    0%   { opacity: 0.85; transform: translateX(0); }
+    100% { opacity: 0; transform: translateX(-10px); }
+  }]]></style>
+    <defs>
+      <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+        <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.08"/>
+      </filter>
+      <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#199E90"/>
+        <stop offset="100%" stop-color="#0B5C54"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Subtle Botanical Background Leaves -->
+    <path d="M98 545C72 520 58 480 65 445C92 462 110 502 98 545Z" fill="#E6F4F2"/>
+    <path d="M128 545C118 510 125 468 152 440C165 475 156 518 128 545Z" fill="#F1F5F9"/>
+    <path d="M510 545C496 508 504 468 532 442C546 474 538 516 510 545Z" fill="#E6F4F2"/>
+    <line x1="60" y1="548" x2="640" y2="548" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Background Faint Lead Dots -->
+    <g opacity="0.55">
+      <circle cx="88" cy="105" r="18" fill="#F1F5F9"/>
+      <circle cx="88" cy="100" r="5" fill="#CBD5E1"/>
+      <path d="M78 114C78 109 82 106 88 106C94 106 98 109 98 114" fill="#CBD5E1"/>
+
+      <circle cx="485" cy="128" r="22" fill="#F1F5F9"/>
+      <circle cx="485" cy="122" r="6" fill="#CBD5E1"/>
+      <path d="M473 139C473 132 478 129 485 129C492 129 497 132 497 139" fill="#CBD5E1"/>
+
+      <circle cx="640" cy="255" r="18" fill="#F1F5F9"/>
+      <circle cx="640" cy="250" r="5" fill="#CBD5E1"/>
+      <path d="M630 264C630 259 634 256 640 256C646 256 650 259 650 264" fill="#CBD5E1"/>
+    </g>
+
+    <!-- Smartphone Frame -->
+    <g filter="url(#softShadow)">
+      <rect x="128" y="84" width="290" height="464" rx="34" fill="#FFFFFF" stroke="#1E293B" stroke-width="14"/>
+      <rect x="234" y="96" width="78" height="10" rx="5" fill="#E2E8F0"/>
+    </g>
+
+    <!-- ==================== WOMAN HOLDING MAGNET ==================== -->
+    <g class="woman-breathe">
+      <!-- Hair Back -->
+      <path d="M262 152C212 152 184 196 184 256C184 300 174 328 190 342C218 358 292 348 308 320C322 292 316 218 308 188C298 162 282 152 262 152Z" fill="#1E293B"/>
+
+      <!-- Left Arm (Behind Magnet) -->
+      <path d="M312 286L354 320L376 286" stroke="#334155" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="382" cy="278" r="13" fill="#FBD1B4"/>
+
+      <!-- Torso / Blazer -->
+      <path d="M214 274C214 254 316 254 324 278L352 462H184L214 274Z" fill="#334155"/>
+      <!-- White Inner Shirt -->
+      <path d="M242 262L292 262L302 414H224L242 262Z" fill="#FFFFFF"/>
+      <!-- Skirt -->
+      <path d="M192 414H336L352 541H198L192 414Z" fill="#1E293B"/>
+      <!-- Blazer Lapels -->
+      <path d="M242 262L224 414L194 402L214 274L242 262Z" fill="#475569"/>
+      <path d="M292 262L302 414L334 402L324 278L292 262Z" fill="#475569"/>
+
+      <!-- Neck (Seamless) -->
+      <path d="M254 226H282V264C282 272 254 272 254 264V226Z" fill="#FBD1B4"/>
+      <ellipse cx="268" cy="236" rx="14" ry="5" fill="#E6B093" opacity="0.55"/>
+
+      <!-- Head -->
+      <path d="M234 198C234 162 302 162 302 198C302 226 288 238 268 238C248 238 234 226 234 198Z" fill="#FBD1B4"/>
+      <!-- Hair Front Side-Part -->
+      <path d="M232 198C230 162 262 150 288 164C298 170 304 184 302 200C294 182 280 172 262 174C244 176 236 186 232 198Z" fill="#1E293B"/>
+      <path d="M254 162C268 158 282 162 292 172" stroke="#475569" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+
+      <!-- Face Features -->
+      <path d="M256 188C260 185 266 185 269 188" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M282 188C285 185 290 185 293 188" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+      <g class="blink">
+        <circle cx="263" cy="196" r="3" fill="#1E293B"/>
+        <circle cx="288" cy="196" r="3" fill="#1E293B"/>
+      </g>
+      <path d="M276 196L278 206L273 207" stroke="#D99878" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M266 213C272 219 278 219 283 213" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+
+      <!-- ==================== LARGE TEAL MAGNET ==================== -->
+      <g transform="rotate(-14 380 340)">
+        <!-- Magnetic Body -->
+        <path d="M398 258H352C306 258 278 292 278 336C278 380 306 414 352 414H402" stroke="url(#tealGrad)" stroke-width="50" stroke-linecap="butt" fill="none"/>
+        <!-- Metallic Silver Tips -->
+        <rect x="394" y="233" width="38" height="50" rx="4" fill="#CBD5E1" stroke="#1E293B" stroke-width="2"/>
+        <rect x="398" y="389" width="38" height="50" rx="4" fill="#CBD5E1" stroke="#1E293B" stroke-width="2"/>
+      </g>
+
+      <!-- Magnetic Pull Waves -->
+      <g class="mag-wave">
+        <path d="M448 258Q462 274 448 290" stroke="#0D6E64" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+        <path d="M468 380Q482 396 468 412" stroke="#0D6E64" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      </g>
+      <g class="mag-wave-2">
+        <path d="M464 252Q482 274 464 296" stroke="#149184" stroke-width="2" stroke-linecap="round" fill="none"/>
+      </g>
+
+      <!-- Right Arm (Holding Front of Magnet) -->
+      <path d="M210 296L212 362L292 346" stroke="#475569" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="300" cy="344" r="14" fill="#FBD1B4"/>
+    </g>
+
+    <!-- ==================== RIGHT: ATTRACTED LEADS (Moving Toward Magnet) ==================== -->
+    <!-- Lead 1: Man Avatar -->
+    <g class="pull-1" filter="url(#softShadow)">
+      <circle cx="520" cy="242" r="56" fill="#FFFFFF" stroke="#0D6E64" stroke-width="2"/>
+      <clipPath id="lead1Clip"><circle cx="520" cy="242" r="52"/></clipPath>
+      <g clip-path="url(#lead1Clip)">
+        <circle cx="520" cy="242" r="52" fill="#E6F4F2"/>
+        <path d="M482 294C482 268 558 268 558 294V306H482V294Z" fill="#0D6E64"/>
+        <rect x="511" y="252" width="18" height="22" rx="6" fill="#FBD1B4"/>
+        <circle cx="520" cy="232" r="22" fill="#FBD1B4"/>
+        <path d="M498 228C496 206 520 198 538 208C548 214 546 226 542 232C536 218 522 214 508 220C502 222 499 225 498 228Z" fill="#1E293B"/>
+        <circle cx="513" cy="232" r="2.2" fill="#1E293B"/>
+        <circle cx="529" cy="232" r="2.2" fill="#1E293B"/>
+        <path d="M515 242C519 246 523 246 527 242" stroke="#1E293B" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Lead 2: Woman Avatar -->
+    <g class="pull-2" filter="url(#softShadow)">
+      <circle cx="622" cy="316" r="34" fill="#FFFFFF" stroke="#0D6E64" stroke-width="2"/>
+      <clipPath id="lead2Clip"><circle cx="622" cy="316" r="31"/></clipPath>
+      <g clip-path="url(#lead2Clip)">
+        <circle cx="622" cy="316" r="31" fill="#F1F5F9"/>
+        <path d="M600 348C600 332 644 332 644 348V358H600V348Z" fill="#149184"/>
+        <circle cx="622" cy="308" r="14" fill="#FBD1B4"/>
+        <path d="M608 308C608 292 636 292 636 308V324H632V308C626 302 618 302 612 308V324H608V308Z" fill="#1E293B"/>
+        <circle cx="618" cy="310" r="1.5" fill="#1E293B"/>
+        <circle cx="626" cy="310" r="1.5" fill="#1E293B"/>
+      </g>
+    </g>
+
+    <!-- Lead 3: Woman Avatar (Bottom Right) -->
+    <g class="pull-3" filter="url(#softShadow)">
+      <circle cx="536" cy="436" r="46" fill="#FFFFFF" stroke="#0D6E64" stroke-width="2"/>
+      <clipPath id="lead3Clip"><circle cx="536" cy="436" r="43"/></clipPath>
+      <g clip-path="url(#lead3Clip)">
+        <circle cx="536" cy="436" r="43" fill="#E6F4F2"/>
+        <path d="M504 480C504 456 568 456 568 480V490H504V480Z" fill="#0B5C54"/>
+        <circle cx="536" cy="426" r="18" fill="#B57A5C"/>
+        <path d="M518 424C516 404 546 398 556 418C558 422 558 432 554 436C550 422 536 414 518 424Z" fill="#1E293B"/>
+        <circle cx="530" cy="426" r="2" fill="#1E293B"/>
+        <circle cx="543" cy="426" r="2" fill="#1E293B"/>
+        <path d="M532 435C535 438 539 438 542 435" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- ==================== LEFT & TOP: FLOATING DIGITAL MARKETING ICONS ==================== -->
+    <!-- Verified / SEO Trust Badge (Top Right of Phone) -->
+    <g class="float-a" filter="url(#softShadow)">
+      <circle cx="386" cy="134" r="36" fill="#FFFFFF" stroke="#0D6E64" stroke-width="2"/>
+      <circle cx="386" cy="134" r="24" fill="url(#tealGrad)"/>
+      <polyline points="376,134 383,141 397,126" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+
+    <!-- Gift / Lead Offer Box (Top of Phone) -->
+    <g class="float-b" filter="url(#softShadow)">
+      <rect x="238" y="54" width="66" height="58" rx="8" fill="#1E293B"/>
+      <rect x="264" y="54" width="14" height="58" fill="#0D6E64"/>
+      <rect x="238" y="76" width="66" height="12" fill="#0D6E64"/>
+      <path d="M271 54C261 42 250 42 252 54H271Z" fill="#149184"/>
+      <path d="M271 54C281 42 292 42 290 54H271Z" fill="#149184"/>
+    </g>
+
+    <!-- Social Like / Engagement Badge (Top Left) -->
+    <g class="float-c" filter="url(#softShadow)">
+      <circle cx="132" cy="174" r="34" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
+      <path d="M122 178H128V192H122V178ZM131 192H144C146 192 147 190 147 188L149 179C149 177 148 175 145 175H137L139 167C139 165 137 163 135 163L128 176V192H131Z" fill="#FBD1B4" stroke="#1E293B" stroke-width="1.5"/>
+      <circle cx="149" cy="160" r="8" fill="#0D6E64"/>
+      <path d="M149 163.5L148 162.7C146 160.9 145 159.7 145 158.3C145 157.1 146 156 147.2 156C147.9 156 148.6 156.4 149 157C149.4 156.4 150.1 156 150.8 156C152 156 153 157.1 153 158.3C153 159.7 152 160.9 150 162.7L149 163.5Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Ad / Growth Handshake Badge (Mid Left) -->
+    <g class="float-a" filter="url(#softShadow)">
+      <circle cx="90" cy="296" r="46" fill="#FFFFFF" stroke="#0D6E64" stroke-width="2"/>
+      <!-- Megaphone icon representing Ads -->
+      <path d="M72 302V290L98 278V314L72 302Z" fill="url(#tealGrad)"/>
+      <rect x="76" y="302" width="6" height="14" rx="2" fill="#1E293B"/>
+      <path d="M102 287L110 283M104 296H113M102 305L110 309" stroke="#0D6E64" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Rupee / ROI Coin Badge (Lower Left) -->
+    <g class="float-b" filter="url(#softShadow)">
+      <circle cx="118" cy="414" r="32" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
+      <circle cx="118" cy="414" r="22" fill="url(#tealGrad)"/>
+      <text x="118" y="423" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="700">&#8377;</text>
+    </g>
+
+    <!-- Rotating Optimization Gear (Bottom Left) -->
+    <g class="float-c" filter="url(#softShadow)">
+      <circle cx="144" cy="492" r="26" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
+      <g class="spin-gear">
+        <circle cx="144" cy="492" r="10" stroke="#1E293B" stroke-width="6" stroke-dasharray="6 4"/>
+        <circle cx="144" cy="492" r="5" fill="#FFFFFF"/>
+      </g>
+    </g>
+  </svg>

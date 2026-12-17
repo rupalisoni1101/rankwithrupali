@@ -1,0 +1,245 @@
+<svg viewBox="0 0 560 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style><![CDATA[.rwr-contact-stage {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .rwr-contact-stage svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  /* Gentle Breathing */
+  .char-breathe {
+    animation: breathe 4s ease-in-out infinite;
+    transform-origin: bottom center;
+  }
+  @keyframes breathe {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-5px); }
+  }
+
+  /* Natural Eye Blink */
+  .blink {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: blinkEye 4.6s infinite;
+  }
+  @keyframes blinkEye {
+    0%, 92%, 100% { transform: scaleY(1); }
+    95%           { transform: scaleY(0.1); }
+  }
+
+  /* Subtle Call Pulse Waves */
+  .call-waves {
+    animation: callPulse 1.8s ease-out infinite;
+    transform-origin: 185px 190px;
+  }
+  @keyframes callPulse {
+    0%   { opacity: 0.95; transform: scale(0.92); }
+    100% { opacity: 0; transform: scale(1.18); }
+  }
+
+  /* Floating Message Bubble */
+  .msg-float {
+    animation: floatY 3.6s ease-in-out infinite;
+  }
+  @keyframes floatY {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-10px); }
+  }
+
+  /* Bouncing Notification Badge (1) */
+  .badge-bounce {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: popBounce 2.4s ease-in-out infinite;
+  }
+  @keyframes popBounce {
+    0%, 70%, 100% { transform: scale(1) translateY(0); }
+    80%           { transform: scale(1.15) translateY(-4px); }
+    90%           { transform: scale(0.95) translateY(0); }
+  }
+
+  /* Floating Quick-Reply Pill */
+  .pill-float {
+    animation: floatAlt 4.2s ease-in-out infinite 0.5s;
+  }
+  @keyframes floatAlt {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(7px); }
+  }
+
+  /* Live Online Dot */
+  .pulse-dot {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: pulseDot 1.8s ease-in-out infinite;
+  }
+  @keyframes pulseDot {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50%      { transform: scale(1.3); opacity: 0.65; }
+  }]]></style>
+    <defs>
+      <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+        <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.1"/>
+      </filter>
+      <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#149184"/>
+        <stop offset="100%" stop-color="#0B5C54"/>
+      </linearGradient>
+      <linearGradient id="softBg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#E6F4F2"/>
+        <stop offset="100%" stop-color="#F8FAFC"/>
+      </linearGradient>
+      <linearGradient id="skinTone" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#FFE0CC"/>
+        <stop offset="100%" stop-color="#F5C3A6"/>
+      </linearGradient>
+      <linearGradient id="hairGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#2D3748"/>
+        <stop offset="100%" stop-color="#111827"/>
+      </linearGradient>
+      <radialGradient id="blush" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#F48F86" stop-opacity="0.65"/>
+        <stop offset="100%" stop-color="#F48F86" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+
+    <!-- Soft Backdrop Circle -->
+    <circle cx="270" cy="235" r="175" fill="url(#softBg)"/>
+
+    <!-- Decorative Floating Dots -->
+    <circle cx="110" cy="310" r="7" fill="#0D6E64" opacity="0.25"/>
+    <circle cx="460" cy="340" r="10" fill="#1E293B" opacity="0.12"/>
+    <circle cx="420" cy="92" r="5" fill="#0D6E64" opacity="0.5"/>
+
+    <!-- ==================== CALL SOUND WAVES (Left) ==================== -->
+    <g class="call-waves" stroke="#0D6E64" stroke-width="5" stroke-linecap="round">
+      <line x1="126" y1="136" x2="146" y2="152"/>
+      <line x1="108" y1="172" x2="134" y2="178"/>
+      <line x1="122" y1="210" x2="144" y2="198"/>
+    </g>
+
+    <!-- ==================== UPGRADED CUTE GIRL ON CALL ==================== -->
+    <g class="char-breathe">
+      <!-- Layered Flowing Back Hair (Soft Bob Shape) -->
+      <path d="M270 84C212 84 184 126 184 186C184 218 176 244 192 256C206 266 232 254 270 254C308 254 334 266 348 256C364 244 356 218 356 186C356 126 328 84 270 84Z" fill="url(#hairGrad)"/>
+      <!-- Soft Hair Volume Curves -->
+      <path d="M196 196C194 220 198 238 206 248" stroke="#475569" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+      <path d="M344 196C346 220 342 238 334 248" stroke="#475569" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+
+      <!-- Cosy Teal Hoodie / Shoulders -->
+      <path d="M168 386C168 312 212 264 270 264C328 264 372 312 372 386V400H168V386Z" fill="url(#tealGrad)"/>
+      <!-- Inner Cream Top -->
+      <path d="M236 268C248 296 292 296 304 268L308 398H232L236 268Z" fill="#FFFFFF"/>
+      <!-- Soft Hoodie Collar & Lapels -->
+      <path d="M212 276Q270 304 328 276" stroke="#0B5C54" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <path d="M234 282V318" stroke="#E6F4F2" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <path d="M306 282V318" stroke="#E6F4F2" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <!-- Cute Pin Button -->
+      <circle cx="320" cy="342" r="6.5" fill="#FFFFFF" opacity="0.9"/>
+
+      <!-- Seamless Neck -->
+      <path d="M251 224H289V270C289 282 251 282 251 270V224Z" fill="url(#skinTone)"/>
+      <ellipse cx="270" cy="236" rx="18" ry="6.5" fill="#E0A583" opacity="0.45"/>
+
+      <!-- Cute Ears & Small Pearl/Teal Stud -->
+      <circle cx="215" cy="178" r="10" fill="#F2BE9E"/>
+      <circle cx="325" cy="178" r="10" fill="#F2BE9E"/>
+      <circle cx="326" cy="186" r="4" fill="#FFFFFF" stroke="#0D6E64" stroke-width="1.5"/>
+
+      <!-- Soft Rounded Face Shape -->
+      <path d="M217 168C217 122 323 122 323 168C323 206 300 232 270 232C240 232 217 206 217 168Z" fill="url(#skinTone)"/>
+
+      <!-- Layered Side-Swept Bangs & Hair Highlight -->
+      <path d="M212 174C210 120 248 96 292 108C320 116 332 142 328 174C316 144 294 128 268 134C244 139 224 152 212 174Z" fill="url(#hairGrad)"/>
+      <!-- Soft Sweeping Strand on Left -->
+      <path d="M214 166C218 190 222 208 228 220" stroke="url(#hairGrad)" stroke-width="7" stroke-linecap="round"/>
+      <!-- Soft Sweeping Strand on Right -->
+      <path d="M326 166C322 190 318 208 312 220" stroke="url(#hairGrad)" stroke-width="7" stroke-linecap="round"/>
+      <!-- Hair Gloss Highlights -->
+      <path d="M236 118C258 109 282 110 300 120" stroke="#64748B" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+      <path d="M248 128C264 123 278 124 290 130" stroke="#64748B" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+      <!-- Cute Teal Hair Clip -->
+      <rect x="296" y="128" width="22" height="7" rx="3.5" transform="rotate(26 296 128)" fill="#149184"/>
+
+      <!-- Soft Arched Eyebrows -->
+      <path d="M236 154C243 149 253 149 260 154" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+      <path d="M280 154C287 149 297 149 304 154" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Big Expressive Blinking Eyes -->
+      <g class="blink">
+        <!-- Soft Eye Whites -->
+        <ellipse cx="249" cy="173" rx="10.5" ry="11" fill="#FFFFFF"/>
+        <ellipse cx="291" cy="173" rx="10.5" ry="11" fill="#FFFFFF"/>
+        <!-- Dark Warm Irises -->
+        <circle cx="249" cy="173.5" r="7.5" fill="#1E293B"/>
+        <circle cx="291" cy="173.5" r="7.5" fill="#1E293B"/>
+        <!-- Curved Upper Eyelashes -->
+        <path d="M237 169C242 161 256 161 261 169" stroke="#111827" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <path d="M279 169C284 161 298 161 303 169" stroke="#111827" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <!-- Tiny Winged Lashes -->
+        <path d="M237 168L232 163" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M303 168L308 163" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
+        <!-- Double Sparkle Catchlights -->
+        <circle cx="252" cy="170" r="2.8" fill="#FFFFFF"/>
+        <circle cx="246" cy="176.5" r="1.4" fill="#FFFFFF" opacity="0.85"/>
+        <circle cx="294" cy="170" r="2.8" fill="#FFFFFF"/>
+        <circle cx="288" cy="176.5" r="1.4" fill="#FFFFFF" opacity="0.85"/>
+      </g>
+
+      <!-- Soft Gradient Blush Cheeks -->
+      <ellipse cx="232" cy="191" rx="13" ry="7" fill="url(#blush)"/>
+      <ellipse cx="308" cy="191" rx="13" ry="7" fill="url(#blush)"/>
+
+      <!-- Tiny Cute Nose -->
+      <path d="M268 186C269 189 271 189 272 186" stroke="#D99B7A" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+      <!-- Soft Warm Smile -->
+      <path d="M256 199C264 208 276 208 284 199" stroke="#C86D62" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+
+      <!-- ==================== ARM & HAND HOLDING PHONE ==================== -->
+      <!-- Hoodie Sleeve -->
+      <path d="M174 352L188 264L214 274L212 368Z" fill="#0B5C54"/>
+      <rect x="180" y="258" width="38" height="16" rx="8" transform="rotate(14 180 258)" fill="#0D6E64"/>
+
+      <!-- Smartphone -->
+      <g transform="rotate(-18 202 200)">
+        <rect x="186" y="158" width="36" height="72" rx="8" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+        <circle cx="198" cy="170" r="3" fill="#0D6E64"/>
+        <circle cx="206" cy="170" r="2" fill="#64748B"/>
+      </g>
+
+      <!-- Neat Hand & Fingers Holding Phone -->
+      <path d="M196 266C190 252 192 224 206 208C212 201 221 206 218 216C215 225 224 226 225 239C226 256 216 270 196 266Z" fill="url(#skinTone)"/>
+      <path d="M206 218C212 218 216 222 216 226" stroke="#E0A583" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+      <path d="M208 230C214 230 219 233 219 238" stroke="#E0A583" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- ==================== FLOATING EMAIL / MESSAGE BUBBLE ==================== -->
+    <g class="msg-float" filter="url(#softShadow)">
+      <path d="M366 108H474C488 108 498 118 498 132V198C498 212 488 222 474 222H406L378 246V222H366C352 222 342 212 342 198V132C342 118 352 108 366 108Z" fill="#1E293B"/>
+      <rect x="372" y="134" width="96" height="62" rx="8" fill="#FFFFFF"/>
+      <path d="M374 138L420 172L466 138" stroke="#0D6E64" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+      <!-- Bouncing Notification Badge (1) -->
+      <g class="badge-bounce">
+        <circle cx="486" cy="112" r="24" fill="url(#tealGrad)" stroke="#FFFFFF" stroke-width="4"/>
+        <text x="486" y="121" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800">1</text>
+      </g>
+    </g>
+
+    <!-- ==================== FLOATING "ONLINE NOW" REPLY PILL ==================== -->
+    <g class="pill-float" filter="url(#softShadow)">
+      <rect x="348" y="308" width="166" height="52" rx="26" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <circle cx="374" cy="334" r="7" fill="#0D6E64" class="pulse-dot"/>
+      <text x="392" y="331" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800">Free Strategy Call</text>
+      <text x="392" y="346" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">Replies within 24 hrs</text>
+    </g>
+  </svg>
