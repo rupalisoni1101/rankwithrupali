@@ -1,0 +1,220 @@
+<svg width="640" height="500" viewBox="0 0 640 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style><![CDATA[
+
+  .rwr-promo-stage {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+  }
+
+  .rwr-promo-stage svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  /* Smooth Speaker Pulse */
+  .speaker-beat {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: beat 2s ease-in-out infinite;
+  }
+  @keyframes beat {
+    0%, 100% { transform: scale(1) rotate(-14deg); }
+    18%      { transform: scale(1.06) rotate(-18deg); }
+    32%      { transform: scale(0.98) rotate(-12deg); }
+    46%      { transform: scale(1.04) rotate(-15deg); }
+  }
+
+  /* Sound / Broadcast Waves */
+  .wave-ring {
+    transform-origin: 205px 245px;
+    animation: broadcastWave 2s ease-out infinite;
+  }
+  .wave-ring-2 {
+    transform-origin: 205px 245px;
+    animation: broadcastWave 2s ease-out infinite 0.5s;
+  }
+  @keyframes broadcastWave {
+    0%   { opacity: 0.9; transform: scale(0.85); }
+    100% { opacity: 0; transform: scale(1.3); }
+  }
+
+  /* Popping Icons Outward Loop */
+  .pop-icon {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: popFloat 4.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+
+  .pop-in   { animation-delay: 0s;    --dx: -24px; --dy: -22px; }
+  .pop-tw   { animation-delay: 0.55s; --dx: -38px; --dy: -10px; }
+  .pop-ig   { animation-delay: 1.1s;  --dx: -32px; --dy: 22px;  }
+  .pop-pin  { animation-delay: 1.65s; --dx: 30px;  --dy: -20px; }
+  .pop-wa   { animation-delay: 2.2s;  --dx: 38px;  --dy: 8px;   }
+  .pop-fb   { animation-delay: 2.75s; --dx: 26px;  --dy: 24px;  }
+  .pop-like { animation-delay: 3.3s;  --dx: 34px;  --dy: -6px;  }
+  .pop-user { animation-delay: 3.85s; --dx: -30px; --dy: 6px;   }
+  .pop-hrt  { animation-delay: 1.4s;  --dx: 22px;  --dy: 32px;  }
+
+  @keyframes popFloat {
+    0%   { opacity: 0; transform: translate(0, 0) scale(0.4); }
+    16%  { opacity: 1; transform: translate(calc(var(--dx) * 0.45), calc(var(--dy) * 0.45)) scale(1.06); }
+    35%  { opacity: 1; transform: translate(calc(var(--dx) * 0.72), calc(var(--dy) * 0.72)) scale(1); }
+    82%  { opacity: 1; transform: translate(var(--dx), var(--dy)) scale(1); }
+    100% { opacity: 0; transform: translate(calc(var(--dx) * 1.12), calc(var(--dy) * 1.12)) scale(0.75); }
+  }
+
+  /* Four-Point Sparkle Twinkle */
+  .sparkle {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: twinkle 2.4s ease-in-out infinite;
+  }
+  .sparkle-delay { animation-delay: 1.2s; }
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.35; transform: scale(0.75); }
+    50%      { opacity: 1; transform: scale(1.2); }
+  }
+
+]]></style>
+    <defs>
+      <filter id="iconShadow" x="-20%" y="-20%" width="140%" height="150%">
+        <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.1"/>
+      </filter>
+      <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#199E90"/>
+        <stop offset="100%" stop-color="#0B5C54"/>
+      </linearGradient>
+    </defs>
+
+    <!-- ==================== SMARTPHONE FRAME ==================== -->
+    <g filter="url(#iconShadow)">
+      <rect x="195" y="42" width="250" height="430" rx="34" fill="#1E293B"/>
+      <rect x="208" y="55" width="224" height="404" rx="24" fill="#FFFFFF"/>
+      <path d="M278 55H362V66C362 72 357 76 352 76H288C283 76 278 72 278 66V55Z" fill="#1E293B"/>
+
+      <!-- Screen Header UI -->
+      <path d="M234 94L244 85L254 94V104H247V98H241V104H234V94Z" stroke="#94A3B8" stroke-width="1.8" fill="none"/>
+      <line x1="388" y1="90" x2="410" y2="90" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+      <line x1="388" y1="96" x2="410" y2="96" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+      <line x1="388" y1="102" x2="410" y2="102" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Feed Post 1 -->
+      <rect x="224" y="120" width="192" height="218" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+      <circle cx="244" cy="140" r="10" fill="#CBD5E1"/>
+      <rect x="262" y="136" width="84" height="6" rx="3" fill="#CBD5E1"/>
+      <rect x="234" y="160" width="172" height="108" rx="6" fill="#E6F4F2"/>
+      <path d="M234 268L286 218L332 254L362 232L406 268H234Z" fill="#B2DFDB"/>
+      <circle cx="364" cy="190" r="12" fill="#FFFFFF" opacity="0.85"/>
+      <!-- Heart, Comment, Share, Bookmark -->
+      <path d="M244 288C241 284 235 286 237 291C238 294 244 298 244 298C244 298 250 294 251 291C253 286 247 284 244 288Z" fill="#0D6E64"/>
+      <circle cx="268" cy="291" r="6" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+      <polygon points="286,286 297,291 290,293 288,298" stroke="#94A3B8" stroke-width="1.4" fill="none"/>
+      <path d="M394 284H404V299L399 295L394 299V284Z" stroke="#94A3B8" stroke-width="1.5" fill="none"/>
+      <rect x="234" y="308" width="120" height="5" rx="2.5" fill="#CBD5E1"/>
+      <rect x="234" y="319" width="84" height="5" rx="2.5" fill="#E2E8F0"/>
+
+      <!-- Feed Post 2 -->
+      <rect x="224" y="352" width="192" height="72" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="234" y="364" width="64" height="48" rx="6" fill="#E6F4F2"/>
+      <rect x="310" y="370" width="90" height="5" rx="2.5" fill="#CBD5E1"/>
+      <rect x="310" y="382" width="64" height="5" rx="2.5" fill="#E2E8F0"/>
+      <rect x="310" y="394" width="76" height="5" rx="2.5" fill="#E2E8F0"/>
+
+      <!-- Carousel Dots -->
+      <circle cx="308" cy="442" r="3.5" fill="#CBD5E1"/>
+      <circle cx="320" cy="442" r="3.5" fill="#0D6E64"/>
+      <circle cx="332" cy="442" r="3.5" fill="#1E293B"/>
+    </g>
+
+    <!-- ==================== CLEAN PROPER MEGAPHONE SPEAKER ==================== -->
+    <g>
+      <!-- Radiating Broadcast Waves -->
+      <path class="wave-ring" d="M210 202C188 224 188 266 210 288" stroke="#0D6E64" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path class="wave-ring-2" d="M192 186C162 218 162 272 192 304" stroke="#149184" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+
+      <!-- Symmetrical Branded Megaphone (Built horizontally, then rotated cleanly) -->
+      <g class="speaker-beat" filter="url(#iconShadow)">
+        <!-- Handle -->
+        <rect x="318" y="266" width="24" height="56" rx="8" fill="#1E293B"/>
+        <!-- Rear Sound Body -->
+        <rect x="312" y="218" width="62" height="54" rx="10" fill="#E2E8F0" stroke="#1E293B" stroke-width="3"/>
+        <!-- Back Button / Cap -->
+        <rect x="374" y="232" width="12" height="26" rx="4" fill="#0D6E64"/>
+        <!-- Main Speaker Flare Cone (Left-facing) -->
+        <polygon points="312,218 226,184 226,306 312,272" fill="url(#tealGrad)" stroke="#1E293B" stroke-width="3" stroke-linejoin="round"/>
+        <!-- Front Rim Cap -->
+        <rect x="218" y="178" width="14" height="134" rx="7" fill="#FFFFFF" stroke="#1E293B" stroke-width="3"/>
+        <!-- Subtle Highlight Bar on Cone -->
+        <line x1="298" y1="226" x2="242" y2="206" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+      </g>
+    </g>
+
+    <!-- ==================== EXACT SOCIAL ICONS FROM REFERENCE ==================== -->
+
+    <!-- 1. LinkedIn (Top Left) -->
+    <g class="pop-icon pop-in" filter="url(#iconShadow)">
+      <circle cx="152" cy="108" r="32" fill="#E2E8F0"/>
+      <path d="M140 99H146V119H140V99ZM143 96C141 96 139.5 94.5 139.5 92.6C139.5 90.7 141 89.2 143 89.2C145 89.2 146.5 90.7 146.5 92.6C146.5 94.5 145 96 143 96ZM150 99H155.6V101.8H155.7C156.5 100.3 158.4 98.7 161.3 98.7C167.2 98.7 168.3 102.6 168.3 107.6V119H162.3V109C162.3 106.6 162.3 103.5 159 103.5C155.7 103.5 155.2 106.1 155.2 108.8V119H150V99Z" fill="#1E293B"/>
+    </g>
+
+    <!-- 2. Twitter (Left Upper) -->
+    <g class="pop-icon pop-tw" filter="url(#iconShadow)">
+      <circle cx="96" cy="176" r="24" fill="#0D6E64"/>
+      <path d="M107.5 168.8C106.6 169.2 105.7 169.5 104.7 169.6C105.7 169 106.5 168 106.8 166.9C105.9 167.4 104.8 167.8 103.7 168C102.8 167.1 101.5 166.5 100.1 166.5C97.4 166.5 95.2 168.7 95.2 171.4C95.2 171.8 95.2 172.2 95.3 172.5C91.2 172.3 87.6 170.3 85.2 167.4C84.8 168.1 84.5 169 84.5 169.9C84.5 171.6 85.4 173.1 86.7 174C85.9 174 85.1 173.7 84.5 173.4V173.5C84.5 175.8 86.2 177.8 88.4 178.3C88 178.4 87.6 178.5 87.1 178.5C86.8 178.5 86.5 178.5 86.2 178.4C86.8 180.4 88.6 181.8 90.8 181.8C89.1 183.1 87 183.9 84.7 183.9C84.3 183.9 83.9 183.9 83.5 183.8C85.7 185.2 88.3 186 91 186C100.1 186 105 178.5 105 172C105 171.8 105 171.6 105 171.4C106 170.7 106.8 169.8 107.5 168.8Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- 3. User Profile Silhouette (Left Lower) -->
+    <g class="pop-icon pop-user">
+      <circle cx="96" cy="286" r="11" fill="#CBD5E1"/>
+      <path d="M77 318C77 306 85 299 96 299C107 299 115 306 115 318V322H77V318Z" fill="#CBD5E1"/>
+    </g>
+
+    <!-- 4. Instagram (Bottom Left) -->
+    <g class="pop-icon pop-ig" filter="url(#iconShadow)">
+      <circle cx="114" cy="382" r="38" fill="#1E293B"/>
+      <rect x="96" y="364" width="36" height="36" rx="10" stroke="#FFFFFF" stroke-width="2.8" fill="none"/>
+      <circle cx="114" cy="382" r="8.5" stroke="#FFFFFF" stroke-width="2.8" fill="none"/>
+      <circle cx="125" cy="371" r="2.2" fill="#149184"/>
+    </g>
+
+    <!-- 5. Pinterest (Top Right) -->
+    <g class="pop-icon pop-pin" filter="url(#iconShadow)">
+      <circle cx="478" cy="148" r="36" fill="url(#tealGrad)"/>
+      <path d="M478 126C465.8 126 456 135.8 456 148C456 157.3 461.8 165.3 470 168.5C469.8 166.7 469.6 164 470.1 162.1C470.5 160.4 472.7 151.1 472.7 151.1C472.7 151.1 472 149.8 472 147.8C472 144.7 473.8 142.4 476.1 142.4C478 142.4 478.9 143.8 478.9 145.6C478.9 147.5 477.7 150.4 477 153C476.5 155.2 478.1 157 480.3 157C484.2 157 487.2 152.9 487.2 146.9C487.2 141.6 483.4 137.9 478 137.9C471.7 137.9 468 142.6 468 147.5C468 149.4 468.7 151.4 469.6 152.5C469.8 152.7 469.8 152.9 469.8 153.2C469.6 153.9 469.3 155.2 469.2 155.5C469.1 155.9 468.9 156 468.5 155.8C465.8 154.5 464.1 150.6 464.1 147.4C464.1 140.6 469.1 134.3 478.5 134.3C486.1 134.3 492 139.7 492 146.9C492 154.4 487.3 160.5 480.7 160.5C478.5 160.5 476.4 159.3 475.7 158L474.3 163.3C473.8 165.2 472.5 167.6 471.6 169C473.6 169.6 475.8 170 478 170C490.2 170 500 160.2 500 148C500 135.8 490.2 126 478 126Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- 6. Thumbs Up (Right Upper) -->
+    <g class="pop-icon pop-like">
+      <path d="M518 200H526V224H518V200ZM531 224H550C553 224 555 221 555 218L558 204C558 201 556 198 552 198H540L543 186C543 183 540 180 537 180L526 200V224H531Z" fill="#CBD5E1"/>
+    </g>
+
+    <!-- 7. WhatsApp (Right Middle) -->
+    <g class="pop-icon pop-wa" filter="url(#iconShadow)">
+      <circle cx="526" cy="276" r="30" fill="#0D6E64"/>
+      <path d="M526 258C516.1 258 508 266.1 508 276C508 279.6 509.1 283 511 285.8L508.5 294L517.1 291.7C519.8 293.2 522.8 294 526 294C535.9 294 544 285.9 544 276C544 266.1 535.9 258 526 258Z" stroke="#FFFFFF" stroke-width="2.4" fill="none"/>
+      <path d="M520.5 269.5C519.8 271.2 520.5 274 523.2 276.7C525.9 279.4 528.7 280.1 530.4 279.4L532.2 277.6C532.9 276.9 532.3 275.4 531 275L529.2 274.5C528.5 274.3 527.8 274.7 527.4 275.2C527 275.7 526.4 275.6 525.7 275C524.7 274.2 523.8 273.3 523.4 272.5C523.1 271.9 523.5 271.3 523.9 270.9C524.3 270.5 524.5 269.8 524.2 269.1L523.5 267.4C523 266.2 521.4 266.2 520.8 267L520.5 269.5Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- 8. Facebook (Bottom Right) -->
+    <g class="pop-icon pop-fb" filter="url(#iconShadow)">
+      <circle cx="468" cy="368" r="24" fill="#1E293B"/>
+      <path d="M471 382V369H475.2L475.8 364H471V360.8C471 359.3 471.4 358.3 473.5 358.3H476V353.8C475.5 353.7 474 353.6 472.2 353.6C468.4 353.6 465.8 355.9 465.8 360.2V364H461.6V369H465.8V382H471Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- 9. Faint Heart (Lower Right) -->
+    <g class="pop-icon pop-hrt">
+      <path d="M510 416C505 408 494 412 498 421C500 427 510 434 510 434C510 434 520 427 522 421C526 412 515 408 510 416Z" fill="#CBD5E1"/>
+    </g>
+
+    <!-- Four-Point Sparkles -->
+    <path class="sparkle" d="M226 52L229 61L238 64L229 67L226 76L223 67L214 64L223 61Z" fill="#0D6E64"/>
+    <path class="sparkle sparkle-delay" d="M496 76L498 83L505 85L498 87L496 94L494 87L487 85L494 83Z" fill="#149184"/>
+    <path class="sparkle" d="M126 232L128 238L134 240L128 242L126 248L124 242L118 240L124 238Z" fill="#149184"/>
+    <path class="sparkle sparkle-delay" d="M558 342L560 348L566 350L560 352L558 358L556 352L550 350L556 348Z" fill="#0D6E64"/>
+  </svg>
